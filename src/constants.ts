@@ -1,0 +1,2 @@
+export const COUNTER_PACKAGE_ID = "0xc744cc6ced5d58ce28cc17ab66344c45c6967c4bed3a7794de1de2af259df9b8";
+
